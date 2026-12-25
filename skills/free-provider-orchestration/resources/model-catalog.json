@@ -1,0 +1,148 @@
+{
+  "models": [
+    {
+      "key": "opencode/muse-ember-1.1-free",
+      "providerInstanceId": "opencode",
+      "model": "opencode/muse-ember-1.1-free",
+      "quotaGroup": "opencode-shared",
+      "ctxK": 1000,
+      "vision": true,
+      "cli": "opencode",
+      "options": { "variant": "high" },
+      "priority": { "speed": 10, "correctness": 20, "vision": 20, "fast": 25 }
+    },
+    {
+      "key": "opencode/deepseek-v4.1-flash-free",
+      "providerInstanceId": "opencode",
+      "model": "opencode/deepseek-v4.1-flash-free",
+      "quotaGroup": "opencode-shared",
+      "ctxK": 200,
+      "vision": true,
+      "cli": "opencode",
+      "options": { "variant": "high" },
+      "priority": { "speed": 80, "correctness": 10, "vision": 70, "fast": 90 }
+    },
+    {
+      "key": "opencode/hy4-flash-free",
+      "providerInstanceId": "opencode",
+      "model": "opencode/hy4-flash-free",
+      "quotaGroup": "opencode-shared",
+      "ctxK": 1000,
+      "vision": true,
+      "cli": "opencode",
+      "options": { "variant": "high" },
+      "priority": { "speed": 20, "correctness": 55, "vision": 30, "fast": 40 }
+    },
+    {
+      "key": "opencode/nemotron-3.5-super-vl-free",
+      "providerInstanceId": "opencode",
+      "model": "opencode/nemotron-3.5-super-vl-free",
+      "quotaGroup": "opencode-shared",
+      "ctxK": 1000,
+      "vision": true,
+      "cli": "opencode",
+      "options": {},
+      "priority": { "speed": 90, "correctness": 85, "vision": 10, "fast": 85 }
+    },
+    {
+      "key": "opencode/flint-v1.1-free",
+      "providerInstanceId": "opencode",
+      "model": "opencode/flint-v1.1-free",
+      "quotaGroup": "opencode-shared",
+      "ctxK": 262,
+      "vision": false,
+      "cli": "opencode",
+      "options": {},
+      "priority": { "speed": 25, "correctness": 30, "vision": 999, "fast": 55 }
+    },
+    {
+      "key": "opencode/iceman-free",
+      "providerInstanceId": "opencode",
+      "model": "opencode/iceman-free",
+      "quotaGroup": "opencode-separate",
+      "ctxK": 262,
+      "vision": false,
+      "cli": "opencode",
+      "options": {},
+      "priority": { "speed": 30, "correctness": 35, "vision": 999, "fast": 30 }
+    },
+    {
+      "key": "opencode/big-pickle",
+      "providerInstanceId": "opencode",
+      "model": "opencode/big-pickle",
+      "quotaGroup": "opencode-shared",
+      "ctxK": 200,
+      "vision": false,
+      "cli": "opencode",
+      "options": {},
+      "priority": { "speed": 35, "correctness": 45, "vision": 999, "fast": 35 }
+    },
+    {
+      "key": "opencode/nemotron-3.5-lightning-free",
+      "providerInstanceId": "opencode",
+      "model": "opencode/nemotron-3.5-lightning-free",
+      "quotaGroup": "opencode-shared",
+      "ctxK": 262,
+      "vision": false,
+      "cli": "opencode",
+      "options": {},
+      "priority": { "speed": 40, "correctness": 80, "vision": 999, "fast": 10 }
+    },
+    {
+      "key": "opencode/mimo-v2.6-flash-free",
+      "providerInstanceId": "opencode",
+      "model": "opencode/mimo-v2.6-flash-free",
+      "quotaGroup": "opencode-shared",
+      "ctxK": 200,
+      "vision": true,
+      "cli": "opencode",
+      "options": {},
+      "priority": { "speed": 85, "correctness": 90, "vision": 40, "fast": 15 }
+    },
+    {
+      "key": "codex/gpt-6-luna",
+      "providerInstanceId": "codex",
+      "model": "gpt-6-luna",
+      "quotaGroup": "codex",
+      "ctxK": 272,
+      "vision": true,
+      "cli": "codex",
+      "options": { "reasoningEffort": "medium" },
+      "priority": { "speed": 50, "correctness": 25, "vision": 50, "fast": 50 }
+    },
+    {
+      "key": "codex/gpt-5.6-luna",
+      "providerInstanceId": "codex",
+      "model": "gpt-5.6-luna",
+      "quotaGroup": "codex",
+      "ctxK": 272,
+      "vision": true,
+      "cli": "codex",
+      "options": { "reasoningEffort": "medium" },
+      "priority": { "speed": 70, "correctness": 50, "vision": 68, "fast": 70 }
+    },
+    {
+      "key": "antigravity_free/gemini-4-hydrogen",
+      "providerInstanceId": "antigravity_free",
+      "model": "gemini-4-hydrogen",
+      "quotaGroup": "antigravity_free",
+      "ctxK": 250,
+      "vision": true,
+      "cli": "t3-only",
+      "options": { "thought_level": "medium" },
+      "priority": { "speed": 60, "correctness": 40, "vision": 60, "fast": 45 }
+    },
+    {
+      "key": "antigravity_free/gemini-helium",
+      "providerInstanceId": "antigravity_free",
+      "model": "gemini-helium",
+      "quotaGroup": "antigravity_free",
+      "ctxK": 250,
+      "vision": true,
+      "cli": "t3-only",
+      "options": { "thought_level": "medium" },
+      "priority": { "speed": 65, "correctness": 60, "vision": 65, "fast": 20 }
+    }
+  ],
+  "ignored": []
+}
