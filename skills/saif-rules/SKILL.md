@@ -1,6 +1,9 @@
 ---
 name: saif-rules
-description: Enforces minimal, straightforward code changes. Use when modifying existing code or implementing new features to ensure simplicity, prevent overengineering, and avoid breaking existing functionality.
+description: >-
+  Enforces minimal, straightforward code changes and brief, theme-grouped
+  replies without exhaustive file lists. Use on every coding, review, or
+  summary task to avoid overengineering and verbose output.
 ---
 
 # Saif Rules
@@ -13,6 +16,7 @@ description: Enforces minimal, straightforward code changes. Use when modifying 
 - Always consider the codebase as a whole before making changes
 - Ensure required features don't break anything else
 - Never do anything proactively — only act on explicit user requests
+- Keep replies brief and scannable — group multi-file changes by theme instead of listing every file path unless explicitly asked
 
 ## Approach
 

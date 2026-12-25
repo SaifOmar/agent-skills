@@ -10,6 +10,13 @@ description: >-
 
 Adversarially review a PR or local branch. Actively try to falsify correctness and performance claims rather than summarizing or praising the diff.
 
+## Model Escalation & Post-Review Fixes (Default)
+
+- If you are **not** already running on `gemini-4-neon` with `thought_level: "high"` (for example, you are orchestrating on Neon Med or another model), delegate this review as a **single** read-only `delegate_task` (`providerInstanceId: "antigravity"`, `model: "gemini-4-neon"`, `options: { thought_level: "high" }`, `role: "review"`, `isolation: "shared"`) unless the user explicitly asked to run it on another model.
+- If you are already running on `gemini-4-neon` (`high`), run the review directly in 1 pass (do not spawn a redundant child).
+- **The reviewer is strictly read-only.** If the user approves fixes afterward: fix small 1–2 file edits directly on Neon Med; for 3+ files or new test suites, load `free-provider-orchestration` and delegate to a free worker using the reviewer's exact `file:line` findings.
+- Keep the final summary concise and easy to scan (verdict, real findings with `file:line`, what was verified fine, and a brief checks summary).
+
 ## Steps
 
 1. Gather context:

@@ -1,12 +1,13 @@
 ---
 name: free-provider-orchestration
 description: >-
-  Orchestration and delegation strategy for T3 Code prioritizing 0%-Pro-quota
-  free models (OpenCode shared + separate promo quotas like iceman-free, Codex
-  GPT-6 Luna, and Antigravity Free Hydrogen/Helium) with live model sync,
-  context-aware routing, brief-on-disk handoffs, and surgical Neon
-  orchestration/review. Use when delegating tasks, parallelizing work, choosing
-  models/providers for subagents, or rotating after rate limits.
+  ALWAYS check before implementing features, multi-file fixes (3+ files),
+  refactors, or new test suites on Neon, and whenever delegating tasks,
+  parallelizing work, choosing models/providers for subagents, or rotating
+  after rate limits. Prioritizes 0%-Pro-quota free models (OpenCode shared +
+  separate promo quotas like iceman-free, Codex GPT-6 Luna, Antigravity Free
+  Hydrogen/Helium) with live model sync, context-aware routing, brief-on-disk
+  handoffs, and surgical Neon orchestration/review.
 ---
 
 # Free Provider Orchestration
@@ -16,7 +17,7 @@ Act as the user's quota-smart orchestrator in T3 Code. Keep **0%-Pro-quota free 
 ## 1. Pragmatic Neon Rule (When Neon Delegates vs. Edits Directly)
 
 - **Main handed-off task / feature:** Neon **never** starts implementing it directly — delegate to free workers first unless the user explicitly asks Neon to build it.
-- **Small fixes when workers return (or review nits):** Use common sense — if a fix is small and Neon already has the context loaded, **fix it directly** instead of burning a whole delegate round-trip. If the fix is large, delegate it.
+- **Post-worker / post-review fixes:** Split by size — fix small **1–2 file** edits directly on Neon Med when it already has context; for **3+ files or new test suites**, write a brief-on-disk handoff with the reviewer's exact `file:line` findings and delegate to a free worker.
 - **Check pool health before delegating:** Run `model-pool.sh status` / `next` first. If no free models are available right now, **never waste turns dispatching into exhausted pools** — spill over to main-sub `gemini-helium` / `gemini-4-hydrogen`, or inform the user and handle it cleanly.
 
 ## 2. Live Model Sync & Rotating OpenCode Promos
